@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects API — Peng LI</title>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="service-desc" type="application/json" href="/api/openapi.json">
+  <style>
+    body{max-width:42rem;margin:6vh auto;padding:0 1.3rem;background:#fbfaf7;color:#272422;font:1.1rem/1.6 system-ui}
+    h1,h2{font-family:Georgia,serif;line-height:1.2;margin-top:1.4em}
+    a{color:#8b2f23;text-underline-offset:.2em}pre{background:#efece6;padding:1rem;overflow:auto;font-size:.93rem}code{overflow-wrap:anywhere}
+  </style>
+</head>
+<body>
+<nav><a href="/">Peng LI</a> / <a href="/projects/">Projects</a></nav>
+<main>
+<h1>Projects API</h1>
+<p>Retrieve the public research and course projects listed on this site in a single request. No sign-in, API key, or query parameters are required.</p>
+<h2>Request</h2>
+<p><code>GET <a href="https://pengli.me/api/v1/projects.json">/api/v1/projects.json</a></code></p>
+<pre><code>curl -fsS https://pengli.me/api/v1/projects.json</code></pre>
+<h2>Response</h2>
+<p>A successful request returns HTTP 200 and a JSON object. Each entry in the <code>projects</code> array contains the project’s <code>title</code> and the absolute <code>url</code> of its page. This example shows one entry.</p>
+<pre><code>{
+  "projects": [
+    {
+      "title": "ScopeShift",
+      "url": "https://pengli.me/projects/scopeshift"
+    }
+  ]
+}</code></pre>
+<p><a href="/api/openapi.json">OpenAPI specification</a> · <a href="/.well-known/api-catalog">API catalog</a></p>
+</main>
+</body>
+</html>

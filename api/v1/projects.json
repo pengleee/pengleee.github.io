@@ -1,0 +1,16 @@
+{
+  "projects": [
+    {
+      "title": "ScopeShift",
+      "url": "https://pengli.me/projects/scopeshift"
+    },
+    {
+      "title": "Corpus-Based Analysis of Linguistic Markers of Misinformation",
+      "url": "https://pengli.me/projects/misinformation"
+    },
+    {
+      "title": "End-to-End Retrieval-Augmented Generation System",
+      "url": "https://pengli.me/projects/rag"
+    }
+  ]
+}

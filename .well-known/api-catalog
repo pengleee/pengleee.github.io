@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://pengli.me/api/v1/projects.json",
+      "service-desc": [
+        {
+          "href": "https://pengli.me/api/openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://pengli.me/api/",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}
