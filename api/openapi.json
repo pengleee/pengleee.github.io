@@ -1,0 +1,56 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Peng LI Projects API",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://pengli.me"
+    }
+  ],
+  "paths": {
+    "/api/v1/projects.json": {
+      "get": {
+        "operationId": "listProjects",
+        "summary": "List public research and course projects",
+        "responses": {
+          "200": {
+            "description": "The public project index",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "projects"
+                  ],
+                  "properties": {
+                    "projects": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "title",
+                          "url"
+                        ],
+                        "properties": {
+                          "title": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string",
+                            "format": "uri"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
